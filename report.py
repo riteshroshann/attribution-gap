@@ -94,7 +94,7 @@ def figure(c, claims, path, title):
         ax.axline((0, 0), slope=1, color="#999999", lw=0.8)
         ax.scatter(x[~ours], y[~ours], s=14, facecolors="none", edgecolors="#999999", lw=0.8, label="other heads")
         ax.scatter(x[ours], y[ours], s=22, color="#2f5d8a", lw=0, label="in the published circuit")
-        for i in np.argsort(-np.abs(y - x))[:5]:
+        for i in np.argsort(-np.abs(y - x))[:3]:
             ax.annotate(label(names[i]), (x[i], y[i]), xytext=(5, -3), textcoords="offset points", fontsize=8)
         ax.set(xlim=(-lim, lim), ylim=(-lim, lim), aspect="equal", xlabel="exact patching")
         ax.set_ylabel(f"{m} patching" if m == "attribution" else "with the second-order term")
