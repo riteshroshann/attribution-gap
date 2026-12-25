@@ -36,4 +36,4 @@ Written 2026-12-25, before any patching was run. Later changes go under Deviatio
 
 ## Deviations
 
-None.
+**2026-12-25, after the pilot and before any MAIN run.** Nothing in the plan is changed. Two facts from the pilot are recorded here because they bear on it. The pilot has 100 prompts, so its flip rates come from sets of 50 and not 100, which makes its floor higher than the main study's will be. And exact patching disagreed with 7 of the 31 IOI statements, including the sign of head 9.6. The kill rule asks for fewer than half agreeing, so it was not triggered.
